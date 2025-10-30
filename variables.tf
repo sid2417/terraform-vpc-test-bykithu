@@ -1,4 +1,4 @@
-variable "comman_tags" {
+variable "common_tags" {
     type = map(string)
     default = {
         Name = "Morrisons"

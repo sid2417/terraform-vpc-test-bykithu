@@ -1,6 +1,6 @@
 module "vpc_test" {
     source = "../terraform-vpc-bykithu"
-    comman_tags = var.comman_tags
+    common_tags = var.common_tags
     project_name = "morrisons"
     public_subnets_cidrs = var.public_subnets_cidrs
     private_subnets_cidrs = var.private_subnets_cidrs
